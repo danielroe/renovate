@@ -87,6 +87,12 @@
         "vue"
       ],
       "schedule": ["at any time"]
+    },
+    {
+      "description": "mcr.microsoft.com images have no release timestamps, so minimumReleaseAge would hold them back indefinitely",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["mcr.microsoft.com/playwright"],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
     }
   ],
   "postUpdateOptions": [
