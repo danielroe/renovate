@@ -6,7 +6,8 @@
   ],
   "prConcurrentLimit": 3,
   "branchConcurrentLimit": 3,
-  "dependencyDashboardAutoclose": true,
-  "minimumReleaseAge": "3 days",
-  "inactiveCloseAutoMerge": true
+  "dependencyDashboard": {
+    "autoclose": true
+  },
+  "minimumReleaseAge": "3 days"
 }
