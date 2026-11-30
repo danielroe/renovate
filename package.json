@@ -10,7 +10,7 @@
     "prepare": "pnpm test"
   },
   "devDependencies": {
-    "renovate": "44.257.9"
+    "renovate": "45.4.0"
   },
   "packageManager": "pnpm@12.23.0"
 }
